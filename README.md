@@ -1,16 +1,71 @@
-## Hi there 👋
 
-<!--
-**Logsti/Logsti** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 👋 你好，我是 Logsti
 
-Here are some ideas to get you started:
+### 嵌入式软件工程师 | 车辆控制算法研发工程师
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+专注于车辆控制算法与嵌入式软件开发，主要研究方向包括摩托车电子控制系统、智能悬架控制及汽车电子技术。
+
+---
+
+## 🚀 关于我
+
+- 🏍️ 专注于摩托车电子控制系统研发
+- ⚙️ 主要从事电子减震、电子离合等车辆控制算法开发
+- 💻 具备 MCU 底层驱动开发及嵌入式软件独立开发能力
+- 📊 熟悉 MATLAB / Simulink 建模与控制算法仿真
+- 🤖 探索 AI 在工程研发及自动化仿真中的应用
+- 🔧 持续学习 AUTOSAR、汽车电子及嵌入式软件架构
+
+## 🛠️ 技术能力
+
+### 车辆控制算法
+- 电子减震控制算法
+- 电子离合控制算法
+- 车辆动力学与控制策略
+- 控制算法建模、仿真与验证
+
+### 嵌入式软件开发
+- MCU 芯片选型与应用开发
+- 底层驱动程序开发
+- 嵌入式控制算法移植与实现
+- 系统调试、功能测试与算法验证
+
+### 建模与仿真
+- MATLAB / Simulink
+- BikeSim-Simulink 联合仿真
+- 控制算法仿真与分析
+- AI 辅助自动化仿真流程
+
+### 汽车电子
+- AUTOSAR
+- MCAL / BSW
+- 汽车电子控制系统开发
+
+## 🏆 研发经历与成果
+
+- **联合仿真平台搭建：** 独立从零搭建 BikeSim-Simulink 摩托车联合仿真平台，实现车辆模型与控制算法的联合仿真。
+- **AI 自动化仿真：** 基于 AI 技术实现仿真流程自动化，提高控制算法研发与验证效率。
+- **控制算法自主研发：** 开展电子减震、电子离合等车辆控制算法的设计与开发。
+- **知识产权成果：** 一项与电子减震控制算法相关的国家发明专利正在申请中。
+- **嵌入式系统开发：** 独立完成从芯片选型、底层驱动开发、控制算法实现，到系统调试、测试及算法验证的完整研发流程。
+
+## 📚 技术方向
+
+持续关注和研究：
+
+- 摩托车电子控制系统
+- 半主动电子悬架控制
+- 车辆动力学与控制
+- 嵌入式软件架构
+- AUTOSAR 软件开发
+- AI 辅助工程研发
+
+---
+
+## 📫 联系方式
+
+- GitHub：[@Logsti](https://github.com/Logsti)
+- 网易邮箱：song971222@163.com
+---
+
+*专注技术，持续探索，让算法真正落地。*
